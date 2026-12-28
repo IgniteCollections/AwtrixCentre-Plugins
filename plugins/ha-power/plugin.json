@@ -1,0 +1,17 @@
+{
+  "apiVersion": "awtrixcentre/v0.1",
+  "id": "ha-power",
+  "version": "0.1.0",
+  "name": "家庭用电",
+  "source": {
+    "provider": "ha.state",
+    "binding": "power_w"
+  },
+  "refreshSeconds": 60,
+  "maxAgeSeconds": 180,
+  "display": {
+    "template": "PWR {value}W",
+    "color": "#55DD66",
+    "decimals": 0
+  }
+}

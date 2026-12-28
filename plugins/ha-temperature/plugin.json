@@ -1,0 +1,17 @@
+{
+  "apiVersion": "awtrixcentre/v0.1",
+  "id": "ha-temperature",
+  "version": "0.1.0",
+  "name": "HA 室内温度",
+  "source": {
+    "provider": "ha.state",
+    "binding": "indoor_c"
+  },
+  "refreshSeconds": 60,
+  "maxAgeSeconds": 180,
+  "display": {
+    "template": "IN {value}C",
+    "color": "#56CFFF",
+    "decimals": 1
+  }
+}

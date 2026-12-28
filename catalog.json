@@ -1,0 +1,137 @@
+[
+  {
+    "apiVersion": "awtrixcentre/v0.1",
+    "id": "stocks",
+    "version": "0.1.0",
+    "name": "股票行情",
+    "source": {
+      "provider": "http.json",
+      "binding": "stock_quote",
+      "pointer": "/text"
+    },
+    "refreshSeconds": 300,
+    "maxAgeSeconds": 900,
+    "display": {
+      "template": "{value}",
+      "color": "#C9D8ED"
+    }
+  },
+  {
+    "apiVersion": "awtrixcentre/v0.1",
+    "id": "ha-humidity",
+    "version": "0.1.1",
+    "name": "室内湿度",
+    "source": {
+      "provider": "ha.state",
+      "binding": "humidity"
+    },
+    "refreshSeconds": 60,
+    "maxAgeSeconds": 240,
+    "display": {
+      "template": "RH {value}%",
+      "color": "#57B9FF",
+      "decimals": 0
+    }
+  },
+  {
+    "apiVersion": "awtrixcentre/v0.1",
+    "id": "ha-power",
+    "version": "0.1.0",
+    "name": "家庭用电",
+    "source": {
+      "provider": "ha.state",
+      "binding": "power_w"
+    },
+    "refreshSeconds": 60,
+    "maxAgeSeconds": 180,
+    "display": {
+      "template": "PWR {value}W",
+      "color": "#55DD66",
+      "decimals": 0
+    }
+  },
+  {
+    "apiVersion": "awtrixcentre/v0.1",
+    "id": "ha-temperature",
+    "version": "0.1.0",
+    "name": "HA 室内温度",
+    "source": {
+      "provider": "ha.state",
+      "binding": "indoor_c"
+    },
+    "refreshSeconds": 60,
+    "maxAgeSeconds": 180,
+    "display": {
+      "template": "IN {value}C",
+      "color": "#56CFFF",
+      "decimals": 1
+    }
+  },
+  {
+    "apiVersion": "awtrixcentre/v0.1",
+    "id": "ha-entity",
+    "version": "0.2.0",
+    "name": "HomeAssistant助手",
+    "source": {
+      "provider": "ha.state",
+      "binding": "entity"
+    },
+    "refreshSeconds": 60,
+    "maxAgeSeconds": 180,
+    "display": {
+      "template": "{value}",
+      "color": "#43E38A"
+    }
+  },
+  {
+    "apiVersion": "awtrixcentre/v0.1",
+    "id": "weather",
+    "version": "0.1.0",
+    "name": "HA 天气",
+    "source": {
+      "provider": "ha.state",
+      "binding": "weather"
+    },
+    "refreshSeconds": 300,
+    "maxAgeSeconds": 900,
+    "display": {
+      "template": "{value}C",
+      "color": "#FFD166",
+      "decimals": 1
+    }
+  },
+  {
+    "apiVersion": "awtrixcentre/v0.1",
+    "id": "btc-usd",
+    "version": "0.2.0",
+    "name": "数字货币行情",
+    "source": {
+      "provider": "http.json",
+      "binding": "crypto_usd",
+      "pointer": "/text"
+    },
+    "refreshSeconds": 120,
+    "maxAgeSeconds": 360,
+    "display": {
+      "template": "{value}",
+      "color": "#F7931A"
+    }
+  },
+  {
+    "apiVersion": "awtrixcentre/v0.1",
+    "id": "ha-pressure",
+    "version": "0.1.0",
+    "name": "气压",
+    "source": {
+      "provider": "ha.state",
+      "binding": "pressure_hpa"
+    },
+    "refreshSeconds": 60,
+    "maxAgeSeconds": 240,
+    "display": {
+      "template": "{value} hPa",
+      "color": "#68E8FF",
+      "decimals": 0
+    }
+  }
+]

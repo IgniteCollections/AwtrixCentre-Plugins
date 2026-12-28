@@ -1,0 +1,17 @@
+{
+  "apiVersion": "awtrixcentre/v0.1",
+  "id": "ha-pressure",
+  "version": "0.1.0",
+  "name": "气压",
+  "source": {
+    "provider": "ha.state",
+    "binding": "pressure_hpa"
+  },
+  "refreshSeconds": 60,
+  "maxAgeSeconds": 240,
+  "display": {
+    "template": "{value} hPa",
+    "color": "#68E8FF",
+    "decimals": 0
+  }
+}
