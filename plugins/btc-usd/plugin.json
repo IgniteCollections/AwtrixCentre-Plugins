@@ -1,0 +1,17 @@
+{
+  "apiVersion": "awtrixcentre/v0.1",
+  "id": "btc-usd",
+  "version": "0.2.0",
+  "name": "数字货币行情",
+  "source": {
+    "provider": "http.json",
+    "binding": "crypto_usd",
+    "pointer": "/text"
+  },
+  "refreshSeconds": 120,
+  "maxAgeSeconds": 360,
+  "display": {
+    "template": "{value}",
+    "color": "#F7931A"
+  }
+}
