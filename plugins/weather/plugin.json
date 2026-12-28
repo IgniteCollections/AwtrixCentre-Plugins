@@ -1,0 +1,17 @@
+{
+  "apiVersion": "awtrixcentre/v0.1",
+  "id": "weather",
+  "version": "0.1.0",
+  "name": "HA 天气",
+  "source": {
+    "provider": "ha.state",
+    "binding": "weather"
+  },
+  "refreshSeconds": 300,
+  "maxAgeSeconds": 900,
+  "display": {
+    "template": "{value}C",
+    "color": "#FFD166",
+    "decimals": 1
+  }
+}

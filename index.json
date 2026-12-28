@@ -1,0 +1,53 @@
+{
+  "apiVersion": "awtrixcentre/v0.1",
+  "plugins": [
+    {
+      "id": "stocks",
+      "manifest": "plugins/stocks/plugin.json",
+      "version": "0.1.0",
+      "status": "available"
+    },
+    {
+      "id": "ha-humidity",
+      "manifest": "plugins/ha-humidity/plugin.json",
+      "version": "0.1.1",
+      "status": "available"
+    },
+    {
+      "id": "ha-power",
+      "manifest": "plugins/ha-power/plugin.json",
+      "version": "0.1.0",
+      "status": "available"
+    },
+    {
+      "id": "ha-temperature",
+      "version": "0.1.0",
+      "manifest": "plugins/ha-temperature/plugin.json",
+      "status": "available"
+    },
+    {
+      "id": "ha-entity",
+      "version": "0.2.0",
+      "manifest": "plugins/ha-entity/plugin.json",
+      "status": "builtin"
+    },
+    {
+      "id": "weather",
+      "version": "0.1.0",
+      "manifest": "plugins/weather/plugin.json",
+      "status": "builtin"
+    },
+    {
+      "id": "btc-usd",
+      "version": "0.2.0",
+      "manifest": "plugins/btc-usd/plugin.json",
+      "status": "builtin"
+    },
+    {
+      "id": "ha-pressure",
+      "version": "0.1.0",
+      "manifest": "plugins/ha-pressure/plugin.json",
+      "status": "available"
+    }
+  ]
+}
